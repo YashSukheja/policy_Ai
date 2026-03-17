@@ -1,0 +1,324 @@
+[ 
+ { 
+ "name":"Pradhan Mantri Jan Dhan Yojana", 
+ "category":"Financial Inclusion", 
+ "description":"National mission to provide universal access to banking facilities.", 
+ "eligibility":"Any Indian citizen without a bank account", 
+ "benefits":"Zero balance bank account, debit card, insurance cover", 
+ "apply_link":"https://pmjdy.gov.in" 
+ }, 
+ { 
+ "name":"Ayushman Bharat Pradhan Mantri Jan Arogya Yojana", 
+ "category":"Healthcare", 
+ "description":"Health insurance scheme for economically vulnerable families.", 
+ "eligibility":"Families identified in SECC database", 
+ "benefits":"₹5 lakh health coverage per family per year", 
+ "apply_link":"https://pmjay.gov.in" 
+ }, 
+ { 
+ "name":"Pradhan Mantri Kisan Samman Nidhi", 
+ "category":"Agriculture", 
+ "description":"Direct income support scheme for farmers.", 
+ "eligibility":"Small and marginal farmers owning cultivable land", 
+ "benefits":"₹6000 per year", 
+ "apply_link":"https://pmkisan.gov.in" 
+ }, 
+ { 
+ "name":"Pradhan Mantri Fasal Bima Yojana", 
+ "category":"Agriculture", 
+ "description":"Crop insurance scheme protecting farmers from crop loss.", 
+ "eligibility":"Farmers growing notified crops", 
+ "benefits":"Insurance coverage for crop loss", 
+ "apply_link":"https://pmfby.gov.in" 
+ }, 
+ { 
+ "name":"Pradhan Mantri Awas Yojana", 
+ "category":"Housing", 
+ "description":"Affordable housing scheme for urban and rural poor.", 
+ "eligibility":"EWS, LIG and MIG households", 
+ "benefits":"Interest subsidy for housing loans", 
+ "apply_link":"https://pmaymis.gov.in" 
+ }, 
+ { 
+ "name":"Beti Bachao Beti Padhao", 
+ "category":"Women Welfare", 
+ "description":"Campaign to improve child sex ratio and support girl education.", 
+ "eligibility":"Girls and families across India", 
+ "benefits":"Awareness programs and educational support", 
+ "apply_link":"https://wcd.nic.in/bbbp-schemes" 
+ }, 
+ { 
+ "name":"Atal Pension Yojana", 
+ "category":"Pension", 
+ "description":"Pension scheme for workers in the unorganized sector.", 
+ "eligibility":"Citizens aged 18–40 with bank accounts", 
+ "benefits":"Monthly pension after retirement", 
+ "apply_link":"https://npscra.nsdl.co.in" 
+ }, 
+ { 
+ "name":"Pradhan Mantri Mudra Yojana", 
+ "category":"Entrepreneurship", 
+ "description":"Loan scheme for micro and small businesses.", 
+ "eligibility":"Small entrepreneurs and MSMEs", 
+ "benefits":"Loans up to ₹10 lakh", 
+ "apply_link":"https://mudra.org.in" 
+ }, 
+ { 
+ "name":"Startup India Initiative", 
+ "category":"Entrepreneurship", 
+ "description":"Promotes startups and innovation in India.", 
+ "eligibility":"Registered startups", 
+ "benefits":"Funding support and tax exemptions", 
+ "apply_link":"https://startupindia.gov.in" 
+ }, 
+ { 
+ "name":"Skill India Mission", 
+ "category":"Employment", 
+ "description":"Skill training initiative to improve employability.", 
+ "eligibility":"Youth and job seekers", 
+ "benefits":"Skill development programs", 
+ "apply_link":"https://skillindia.gov.in" 
+ }, 
+ { 
+ "name":"Digital India Mission", 
+ "category":"Digital Governance", 
+ "description":"Program to transform India into digitally empowered society.", 
+ "eligibility":"Citizens and businesses", 
+ "benefits":"Digital infrastructure and services", 
+ "apply_link":"https://digitalindia.gov.in" 
+ }, 
+ { 
+ "name":"Stand Up India", 
+ "category":"Entrepreneurship", 
+ "description":"Supports entrepreneurship among women and SC/ST communities.", 
+ "eligibility":"SC/ST entrepreneurs and women", 
+ "benefits":"Bank loans ₹10 lakh to ₹1 crore", 
+ "apply_link":"https://standupmitra.in" 
+ }, 
+ { 
+ "name":"Sukanya Samriddhi Yojana", 
+ "category":"Savings", 
+ "description":"Savings scheme for the welfare of girl children.", 
+ "eligibility":"Parents of girls below 10 years", 
+ "benefits":"High interest savings account", 
+ "apply_link":"https://nsiindia.gov.in" 
+ }, 
+ { 
+ "name":"Pradhan Mantri Ujjwala Yojana", 
+ "category":"Energy", 
+ "description":"Provides LPG connections to women from poor households.", 
+ "eligibility":"Women from BPL households", 
+ "benefits":"Free LPG connection", 
+ "apply_link":"https://pmuy.gov.in" 
+ }, 
+ { 
+ "name":"Swachh Bharat Mission", 
+ "category":"Sanitation", 
+ "description":"National cleanliness campaign promoting sanitation.", 
+ "eligibility":"All citizens", 
+ "benefits":"Toilet construction subsidies", 
+ "apply_link":"https://swachhbharatmission.gov.in" 
+ }, 
+ { 
+ "name":"Jal Jeevan Mission", 
+ "category":"Infrastructure", 
+ "description":"Ensures tap water supply to rural households.", 
+ "eligibility":"Rural households", 
+ "benefits":"Safe drinking water supply", 
+ "apply_link":"https://jaljeevanmission.gov.in" 
+ }, 
+ { 
+ "name":"National Health Mission", 
+ "category":"Healthcare", 
+ "description":"Improves healthcare infrastructure and services.", 
+ "eligibility":"Citizens across India", 
+ "benefits":"Improved healthcare facilities", 
+ "apply_link":"https://nhm.gov.in" 
+ }, 
+ { 
+ "name":"PM Jeevan Jyoti Bima Yojana", 
+ "category":"Insurance", 
+ "description":"Life insurance scheme for citizens.", 
+ "eligibility":"Citizens aged 18–50", 
+ "benefits":"₹2 lakh life insurance", 
+ "apply_link":"https://jansuraksha.gov.in" 
+ }, 
+ { 
+ "name":"PM Suraksha Bima Yojana", 
+ "category":"Insurance", 
+ "description":"Accidental insurance scheme.", 
+ "eligibility":"Citizens aged 18–70", 
+ "benefits":"Accidental insurance coverage", 
+ "apply_link":"https://jansuraksha.gov.in" 
+ }, 
+ { 
+ "name":"National Apprenticeship Promotion Scheme", 
+ "category":"Employment", 
+ "description":"Encourages apprenticeship training.", 
+ "eligibility":"Students and employers", 
+ "benefits":"Government stipend support", 
+ "apply_link":"https://apprenticeshipindia.gov.in" 
+ }, 
+  
+ { 
+ "name":"Mission Indradhanush", 
+ "category":"Healthcare", 
+ "description":"Vaccination program for children and pregnant women.", 
+ "eligibility":"Children under 2 years and pregnant women", 
+ "benefits":"Free vaccination", 
+ "apply_link":"https://nhm.gov.in" 
+ }, 
+ { 
+ "name":"National Digital Health Mission", 
+ "category":"Healthcare", 
+ "description":"Creates digital health infrastructure.", 
+ "eligibility":"All citizens", 
+ "benefits":"Digital health records", 
+ "apply_link":"https://abdm.gov.in" 
+ }, 
+ { 
+ "name":"PM Vishwakarma Yojana", 
+ "category":"Skill Development", 
+ "description":"Supports traditional artisans and craftspeople.", 
+ "eligibility":"Artisans and craftsmen", 
+ "benefits":"Training and financial assistance", 
+ "apply_link":"https://pmvishwakarma.gov.in" 
+ }, 
+ { 
+ "name":"National Rural Livelihood Mission", 
+ "category":"Livelihood", 
+ "description":"Empowers rural poor through self-help groups.", 
+ "eligibility":"Rural households", 
+ "benefits":"Financial assistance and skill training", 
+ "apply_link":"https://aajeevika.gov.in" 
+ }, 
+ { 
+ "name":"National Urban Livelihood Mission", 
+ "category":"Livelihood", 
+ "description":"Improves livelihood opportunities in urban areas.", 
+ "eligibility":"Urban poor", 
+ "benefits":"Skill training and financial support", 
+ "apply_link":"https://nulm.gov.in" 
+ }, 
+ { 
+ "name":"PM Gati Shakti", 
+ "category":"Infrastructure", 
+ "description":"Integrated infrastructure development program.", 
+ "eligibility":"Infrastructure projects", 
+ "benefits":"Coordinated infrastructure planning", 
+ "apply_link":"https://gati.gov.in" 
+ }, 
+ { 
+ "name":"PM Kisan Maan Dhan Yojana", 
+ "category":"Pension", 
+ "description":"Pension scheme for small farmers.", 
+ "eligibility":"Farmers aged 18–40", 
+ "benefits":"Monthly pension after retirement", 
+ "apply_link":"https://maandhan.in" 
+ }, 
+ { 
+ "name":"Soil Health Card Scheme", 
+ "category":"Agriculture", 
+ "description":"Provides soil nutrient status to farmers.", 
+ "eligibility":"Farmers", 
+ "benefits":"Soil testing and fertilizer recommendations", 
+ "apply_link":"https://soilhealth.dac.gov.in" 
+ }, 
+ { 
+ "name":"National Bamboo Mission", 
+ "category":"Agriculture", 
+ "description":"Promotes bamboo cultivation and industry development.", 
+ "eligibility":"Farmers and entrepreneurs", 
+ "benefits":"Financial assistance for bamboo farming", 
+ "apply_link":"https://nbm.nic.in" 
+ }, 
+ { 
+ "name":"Paramparagat Krishi Vikas Yojana", 
+ "category":"Agriculture", 
+ "description":"Promotes organic farming in India.", 
+ "eligibility":"Farmers groups", 
+ "benefits":"Financial support for organic farming", 
+ "apply_link":"https://pgsindia-ncof.gov.in" 
+ }, 
+  
+ { 
+ "name":"National Food Security Act", 
+ "category":"Food Security", 
+ "description":"Ensures subsidized food grains to citizens.", 
+ "eligibility":"Eligible households", 
+ "benefits":"Subsidized rice, wheat, and coarse grains", 
+ "apply_link":"https://nfsa.gov.in" 
+ }, 
+ { 
+ "name":"PM Garib Kalyan Yojana", 
+ "category":"Social Welfare", 
+ "description":"Relief package for poor families.", 
+ "eligibility":"Economically weaker citizens", 
+ "benefits":"Food security and financial support", 
+ "apply_link":"https://pmindia.gov.in" 
+ }, 
+ { 
+ "name":"NIPUN Bharat Mission", 
+ "category":"Education", 
+ "description":"Improves foundational literacy and numeracy.", 
+ "eligibility":"School children", 
+ "benefits":"Better learning programs", 
+ "apply_link":"https://nipunbharat.education.gov.in" 
+ }, 
+ { 
+ "name":"Ayushman Bharat Digital Mission", 
+ "category":"Healthcare", 
+ "description":"Creates digital health ecosystem and records.", 
+ "eligibility":"All citizens", 
+ "benefits":"Digital health ID and records", 
+ "apply_link":"https://abdm.gov.in" 
+ }, 
+ { 
+ "name":"PM eNAM National Agriculture Market", 
+ "category":"Agriculture", 
+ "description":"Online trading platform for agricultural commodities.", 
+ "eligibility":"Farmers and traders", 
+ "benefits":"Better market access and pricing", 
+ "apply_link":"https://enam.gov.in" 
+ }, 
+ { 
+ "name":"Krishi Sinchai Yojana", 
+ "category":"Agriculture", 
+ "description":"Improves irrigation coverage.", 
+ "eligibility":"Farmers", 
+ "benefits":"Subsidies for irrigation infrastructure", 
+ "apply_link":"https://pmksy.gov.in" 
+ }, 
+ { 
+ "name":"Operation Greens Scheme", 
+ "category":"Agriculture", 
+ "description":"Price stabilization scheme for crops.", 
+ "eligibility":"Farmers and producers", 
+ "benefits":"Support for production and marketing", 
+ "apply_link":"https://mofpi.gov.in" 
+ }, 
+ { 
+ "name":"Atal Bhujal Yojana", 
+ "category":"Water Management", 
+ "description":"Improves groundwater management.", 
+ "eligibility":"Selected districts", 
+ "benefits":"Community groundwater management support", 
+ "apply_link":"https://ataljal.mowr.gov.in" 
+ }, 
+ { 
+ "name":"Lakhpati Didi Scheme", 
+ "category":"Women Empowerment", 
+ "description":"Promotes women's self-help group entrepreneurship.", 
+ "eligibility":"Women SHG members", 
+ "benefits":"Training and financial assistance", 
+ "apply_link":"https://aajeevika.gov.in" 
+ }, 
+ { 
+ "name":"PM Vishwakarma Kaushal Samman", 
+ "category":"Skill Development", 
+ "description":"Skill training and support for traditional artisans.", 
+ "eligibility":"Artisans and craftsmen", 
+ "benefits":"Skill training and credit support", 
+ "apply_link":"https://pmvishwakarma.gov.in" 
+ } 
+ ] 
